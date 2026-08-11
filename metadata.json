@@ -1,0 +1,6 @@
+{
+  "name": "오목 (Omok - Gomoku)",
+  "description": "리얼한 나무 바둑판과 입체감 있는 흑백 돌로 즐기는 전통 오목 게임 (AI 대전, 2인 대전, 렌주룰 금수 표시 지원)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
